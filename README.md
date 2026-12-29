@@ -1,5 +1,7 @@
 # 农历节日祝福提醒系统 (lunar-festival-ai-reminder)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > 让你再也不会因为忘记节日祝福而被爸妈骂 🙏  
 > Automated Chinese lunar & solar festival blessing generator and reminder powered by DeepSeek AI, supporting GitHub Actions, WeChat (PushPlus), Termux, Bark, and ntfy.
 
@@ -291,9 +293,9 @@ python3 -m unittest discover -s tests -v
 
 ---
 
-## 开源协议
+## 许可协议
 
-本项目基于 [MIT License](LICENSE) 开源。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX: `LicenseRef-MITNC-1.0`，源码可用协议）发布。
 
 ---
 

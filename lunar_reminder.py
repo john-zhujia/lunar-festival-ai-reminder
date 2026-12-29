@@ -9,7 +9,7 @@
   - Android + Termux（推荐，支持定时自动运行）
   - 任意平台手动运行
 
-授权：MIT
+授权：MITNC-1.0 (MIT + NO CLAUDE License, LicenseRef-MITNC-1.0)
 """
 
 import json
